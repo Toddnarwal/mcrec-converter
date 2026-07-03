@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+frames/
+*.mp4
+reboot-decoded-trimmed-15s.mp4
+check-*.png

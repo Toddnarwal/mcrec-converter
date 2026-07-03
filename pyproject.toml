@@ -1,0 +1,10 @@
+[project]
+name = "mcrec-converter"
+version = "0.1.0"
+description = "Convert MeshCommander / MeshCentral .mcrec desktop recordings to MP4."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.scripts]
+mcrec2mp4 = "mcrec2mp4:main"
